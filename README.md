@@ -4,8 +4,9 @@ A modern dashboard built with the latest Next.js and shadcn/ui components.
 
 ## 🚀 Tech Stack
 
-- **Next.js** 16.0.3 - The React Framework
+- **Next.js** 16.1.6 - The React Framework (aligned with Vercel)
 - **React** 19.2.0 - Latest React version
+- **Node.js** 20+ (project uses Node 24 via `.nvmrc`; Vercel defaults to Node 24)
 - **Tailwind CSS** 4.0 - Utility-first CSS framework
 - **shadcn/ui** - Beautiful, accessible component library
 - **TypeScript** - Type-safe development
@@ -80,7 +81,7 @@ npm start
 
 ### Deploy to Vercel
 
-1. Push the repo to GitHub and import the project in [Vercel](https://vercel.com).
+1. Push the repo to GitHub and import the project in [Vercel](https://vercel.com). Vercel uses **Node.js 24** by default (this repo has `.nvmrc` set to `24`). For CLI deploys, [Vercel CLI](https://vercel.com/docs/cli) v50.x+ (e.g. `npm i -g vercel@50.9.6`) adds the `vercel api` command and improved AI agent integration.
 2. **Environment variables** (in Vercel → Settings → Environment Variables):
    - `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` – required for IOC map and Live Traffic Map.
    - `NEXT_PUBLIC_API_URL` – optional; leave unset to use **dummy data** for widgets and map layers. Set to your backend URL (e.g. `https://api.yourdomain.com`) to use real APIs.

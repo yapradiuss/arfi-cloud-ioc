@@ -1,0 +1,105 @@
+{
+  "lastUpdated": 1769997473627,
+  "devices": {
+    "c8155800002f": {
+      "timestamp": 1769997441455,
+      "success": true
+    },
+    "c81558000137": {
+      "timestamp": 1769997441455,
+      "success": true
+    },
+    "c81558000086": {
+      "timestamp": 1769997441455,
+      "success": true
+    },
+    "c8155800004c": {
+      "timestamp": 1769997441455,
+      "success": true
+    },
+    "c81559000094": {
+      "timestamp": 1769997441455,
+      "success": true
+    },
+    "c81558000035": {
+      "timestamp": 1769997453075,
+      "success": false
+    },
+    "c815580000d1": {
+      "timestamp": 1769997453075,
+      "success": true
+    },
+    "c81558000139": {
+      "timestamp": 1769997453075,
+      "success": true
+    },
+    "c81558000084": {
+      "timestamp": 1769997453075,
+      "success": false
+    },
+    "c81558000031": {
+      "timestamp": 1769997453075,
+      "success": true
+    },
+    "c815580000ac": {
+      "timestamp": 1769997458743,
+      "success": true
+    },
+    "c81558000051": {
+      "timestamp": 1769997458743,
+      "success": true
+    },
+    "c815580000d9": {
+      "timestamp": 1769997458743,
+      "success": true
+    },
+    "c81558000180": {
+      "timestamp": 1769997458743,
+      "success": true
+    },
+    "c8155800016c": {
+      "timestamp": 1769997458743,
+      "success": false
+    },
+    "c81559000091": {
+      "timestamp": 1769997466216,
+      "success": true
+    },
+    "c81558000122": {
+      "timestamp": 1769997466216,
+      "success": false
+    },
+    "c8155900008e": {
+      "timestamp": 1769997466216,
+      "success": false
+    },
+    "c8155900008f": {
+      "timestamp": 1769997466216,
+      "success": true
+    },
+    "c815580001e1": {
+      "timestamp": 1769997466216,
+      "success": true
+    },
+    "c81559000093": {
+      "timestamp": 1769997473627,
+      "success": true
+    },
+    "c815050004f6": {
+      "timestamp": 1769997473627,
+      "success": true
+    },
+    "c815050004f9": {
+      "timestamp": 1769997473627,
+      "success": true
+    },
+    "c815050004f5": {
+      "timestamp": 1769997473627,
+      "success": true
+    },
+    "c815050004de": {
+      "timestamp": 1769997473627,
+      "success": true
+    }
+  }
+}
